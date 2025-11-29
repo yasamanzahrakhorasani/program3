@@ -1,0 +1,6 @@
+c:\users\ip\documents\visual studio 2013\Projects\khorasani .cakhoda3\khorasani .cakhoda3\bin\Debug\khorasani.cakhoda3.exe.config
+c:\users\ip\documents\visual studio 2013\Projects\khorasani .cakhoda3\khorasani .cakhoda3\obj\Debug\khorasani .cakhoda3.csprojResolveAssemblyReference.cache
+c:\users\ip\documents\visual studio 2013\Projects\khorasani .cakhoda3\khorasani .cakhoda3\bin\Debug\khorasani.cakhoda3.exe
+c:\users\ip\documents\visual studio 2013\Projects\khorasani .cakhoda3\khorasani .cakhoda3\bin\Debug\khorasani.cakhoda3.pdb
+c:\users\ip\documents\visual studio 2013\Projects\khorasani .cakhoda3\khorasani .cakhoda3\obj\Debug\khorasani.cakhoda3.exe
+c:\users\ip\documents\visual studio 2013\Projects\khorasani .cakhoda3\khorasani .cakhoda3\obj\Debug\khorasani.cakhoda3.pdb
